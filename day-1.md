@@ -7,3 +7,4 @@
 今天学习视频转色调命令
 ```bash
 ffmpeg -i input.mp4 -vf "negate,hue=180,eq=contrast=1.2:saturation=1.1" output.mp4
+` ``` `
