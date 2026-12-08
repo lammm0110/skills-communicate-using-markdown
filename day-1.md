@@ -1,2 +1,3 @@
-# My Blog
-## Learning Markdown
+# Daily Learning
+## Morning Planning
+## Review
